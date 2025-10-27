@@ -1,0 +1,32 @@
+Título: Glosario legal básico (España) — DEMO RAG
+Aviso: Definiciones orientativas y simplificadas para pruebas. No constituyen asesoramiento jurídico.
+
+Asistencia jurídica gratuita
+- Sistema que permite, a quien cumpla requisitos, recibir orientación y defensa gratuitas por profesionales designados.
+
+Habeas corpus
+- Procedimiento rápido para poner a disposición judicial a quien sea detenido ilegalmente o indebidamente retenido.
+
+Recurso de alzada
+- Recurso administrativo ante el órgano superior del que dictó un acto que no agota la vía administrativa.
+
+Recurso de reposición
+- Recurso administrativo potestativo ante el mismo órgano que dictó el acto.
+
+Recurso contencioso-administrativo
+- Demanda ante los juzgados/tribunales para controlar la legalidad de la actuación administrativa.
+
+Domicilio inviolable
+- Espacio privado protegido frente a entradas o registros sin consentimiento o resolución judicial, salvo supuestos legales.
+
+Datos personales (protección)
+- Información sobre personas identificadas o identificables. Su tratamiento se rige por normas como RGPD y LOPDGDD.
+
+Delito leve
+- Infracción penal de menor gravedad con procedimiento y consecuencias penales atenuadas respecto de otros delitos.
+
+Orden de alejamiento
+- Medida que impide a una persona aproximarse o comunicarse con otra, acordada judicialmente.
+
+Libertad de reunión
+- Derecho a reunirse pacíficamente y sin armas. Puede requerir comunicación previa si se realiza en vías públicas.

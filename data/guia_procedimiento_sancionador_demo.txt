@@ -1,0 +1,29 @@
+Título: Guía no oficial — Procedimiento administrativo sancionador (España) — DEMO RAG
+Aviso: Contenido divulgativo y simplificado para pruebas. Consulta la legislación vigente (p. ej., Ley 39/2015 y 40/2015) y el BOE para el texto oficial.
+
+1) Inicio del procedimiento
+- Puede iniciarse de oficio o por denuncia. Debe existir una comunicación/acto de inicio con hechos imputados y marco jurídico básico.
+
+2) Notificación y acceso al expediente
+- Tienes derecho a ser notificado y a acceder al expediente para conocer los documentos y pruebas.
+
+3) Alegaciones y prueba
+- Derecho de audiencia: puedes presentar alegaciones y proponer/solicitar pruebas pertinentes.
+
+4) Propuesta de resolución
+- La administración formula una propuesta motivada con hechos, fundamentos y propuesta de sanción (si procede).
+
+5) Resolución
+- Debe ser motivada, proporcional y ajustada a Derecho. Debe notificarse.
+
+6) Recursos administrativos (en general)
+- Existen vías de recurso típicas (p. ej., alzada o reposición, según el caso). Los plazos y requisitos dependen de la norma aplicable y de la notificación.
+
+7) Principios y garantías
+- Presunción de inocencia, tipicidad, irretroactividad sancionadora desfavorable, proporcionalidad, no concurrencia de sanciones incompatibles, etc.
+
+8) Recomendaciones prácticas (no legales)
+- Revisa la notificación, fechas y vías de recurso indicadas.
+- Solicita copia del expediente si la necesitas.
+- Ordena tus pruebas y presenta un relato de hechos claro.
+- Si el asunto es relevante o complejo, consulta asesoramiento profesional.

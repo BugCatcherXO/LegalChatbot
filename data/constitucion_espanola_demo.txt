@@ -1,0 +1,42 @@
+Título: Constitución Española — Selección de artículos (RESUMEN NO OFICIAL para pruebas RAG)
+Fuente recomendada: BOE.es (1978, con reformas). Este archivo resume artículos para DEMO.
+Notas: Este texto es un resumen/paráfrasis con fines educativos. Para uso real, reemplace con texto oficial.
+
+Artículo 14 — Igualdad ante la ley
+Idea clave: Todas las personas son iguales ante la ley. Se prohíbe la discriminación por nacimiento, raza, sexo, religión, opinión u otra condición o circunstancia personal o social.
+
+Artículo 15 — Vida e integridad
+Idea clave: Derecho a la vida y a la integridad física y moral. Prohibición de tortura y tratos inhumanos o degradantes.
+
+Artículo 16 — Libertad ideológica y religiosa
+Idea clave: Se garantiza la libertad ideológica, religiosa y de culto, sin más limitación que el mantenimiento del orden público protegido por la ley. Ninguna confesión tendrá carácter estatal.
+
+Artículo 18 — Honor, intimidad e inviolabilidad del domicilio
+Idea clave: Derecho al honor, a la intimidad personal y familiar y a la propia imagen. Inviolabilidad del domicilio. Secreto de las comunicaciones salvo resolución judicial.
+
+Artículo 20 — Libertad de expresión e información
+Idea clave: Se reconocen y protegen los derechos a expresar y difundir libremente pensamientos, a comunicar o recibir información veraz por cualquier medio. Límites: respeto a otros derechos, leyes y protección de la juventud y la infancia.
+
+Artículo 21 — Derecho de reunión y manifestación
+Idea clave: Se reconoce el derecho de reunión pacífica y sin armas. Las reuniones en lugares de tránsito público pueden requerir comunicación previa.
+
+Artículo 24 — Tutela judicial efectiva
+Idea clave: Todas las personas tienen derecho a obtener la tutela efectiva de jueces y tribunales en el ejercicio de sus derechos e intereses legítimos, sin que, en ningún caso, pueda producirse indefensión.
+
+Artículo 27 — Educación
+Idea clave: Derecho a la educación y libertad de enseñanza. La enseñanza básica es obligatoria y gratuita.
+
+Artículo 28 — Libertad sindical y huelga
+Idea clave: Se reconoce el derecho a sindicarse libremente y el derecho de huelga para la defensa de los intereses laborales.
+
+Artículo 33 — Propiedad privada y herencia
+Idea clave: Se reconoce el derecho a la propiedad privada y a la herencia. La función social de estos derechos delimita su contenido.
+
+Artículo 35 — Trabajo
+Idea clave: Derecho al trabajo y a la libre elección de profesión u oficio; a la promoción a través del trabajo y a una remuneración suficiente.
+
+Artículo 47 — Vivienda
+Idea clave: Todos tienen derecho a disfrutar de una vivienda digna y adecuada. Los poderes públicos promoverán las condiciones necesarias.
+
+Artículo 53 — Garantías de los derechos
+Idea clave: Los derechos y libertades vinculan a todos los poderes públicos. Se regulan acciones y recursos (incluido el amparo) para su protección.
